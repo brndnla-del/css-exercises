@@ -31,11 +31,13 @@ body {
   font-weight: 900;
   font-style: italic;
   padding: 0 12px;
+  margin: 8px 0;
 }
 
 .right-container {
   display: flex;
   gap: 8px;
+  align-items: center;
 }
 
 .left-container {
@@ -49,6 +51,7 @@ button {
   color: white;
   padding: 8px 24px;
   display: flex; 
+  
 }
 
 a {
