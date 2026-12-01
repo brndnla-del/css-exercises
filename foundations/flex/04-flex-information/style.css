@@ -5,6 +5,9 @@ body {
 img {
   width: 100px;
   height: 100px;
+  display: flex;
+  flex-wrap: wrap;
+
 }
 
 .title {
@@ -17,7 +20,11 @@ img {
 
 .plants {
   display: flex;
-  
+}
+
+.item {
+  width: 200px;
+  text-align: center;
 }
 
 /* do not edit this footer */
