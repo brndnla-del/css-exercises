@@ -29,6 +29,7 @@ body {
   font-size: 32px;
   font-weight: 900;
   font-style: italic;
+  padding: 0 12px;
 }
 
 .right-container {
@@ -57,4 +58,5 @@ a {
 ul {
   list-style-type: none;
   display: flex;
+  padding: 0 8px;
 }
