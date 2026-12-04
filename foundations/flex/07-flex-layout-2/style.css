@@ -38,10 +38,10 @@ body {
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
-  width: 400px;
-  height: 400px;
+  width: 450px;
+  height: 450px;
   flex: 0 1 auto;
-  margin: 20px;
+  margin: 0 20px;
 }
 
 .card-container {
@@ -49,5 +49,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   flex: 4 1 auto;
+  align-items: center;
+  padding: 48px;
 
 }
